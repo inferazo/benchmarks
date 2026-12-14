@@ -1,0 +1,6 @@
+results/
+data/*/test/
+data/public-medical/
+__pycache__/
+*.pyc
+.venv/

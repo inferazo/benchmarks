@@ -1,0 +1,46 @@
+# Inferazo benchmarks
+
+Test suites for open models doing the work regulated teams can't send to a cloud API: clinical notes, bank
+statements, invoices, ID checks, redaction. They run on your own hardware, against any OpenAI-compatible
+server, and score every answer by rule, with no judge model.
+
+| Suite | Tasks | Dev items |
+|---|---|---|
+| Healthcare | note extraction, AI scribe (visit conversation to note), ICD-10 coding, de-identification, medication reconciliation, policy Q&A, prompt injection, over-refusal | 87 |
+| Banking | statement extraction, categorisation, invoice extraction, redaction, AML rule screening, KYC matching, policy Q&A, prompt injection, over-refusal | 84 |
+| Public medical | MedQA, MedMCQA, PubMedQA (downloaded, not bundled) | 150 each |
+
+All synthetic data is generated from an answer key, so the right answer is known exactly. Details, traps and
+limits: [docs/METHOD.md](docs/METHOD.md). What else exists and the gaps this fills: [docs/LANDSCAPE.md](docs/LANDSCAPE.md).
+
+## Run it
+
+Python 3.9+, standard library only, so it works on an air-gapped machine.
+
+```bash
+python -m bench.gen                                   # rebuild the dev sets (already in data/)
+python -m bench.run --suite healthcare --oracle       # self-test: must score 100
+
+# point it at a model (llama-server, Ollama, vLLM, LM Studio ...)
+python -m bench.run --suite healthcare --model qwen4 --base-url http://127.0.0.1:8080/v1
+python -m bench.run --suite banking --model qwen4 --repeats 3 \
+    --extra '{"chat_template_kwargs": {"enable_thinking": false}}'
+
+python -m bench.report results                        # results/REPORT.md, every model side by side
+python -m bench.fetch_public --n 200                  # optional public baselines
+```
+
+For a hosted model, put its key in `BENCH_API_KEY` (or name another variable with `--api-key-env`).
+
+## Private test set
+
+Rankings use a `test` split made with a seed we don't publish:
+`python -m bench.gen --split test --seed <secret>`. It is git-ignored. To test a model on your own
+documents, write items in the same JSONL format (`messages`, `expected`, `scoring`) and nothing leaves your machine.
+
+## Status
+
+v0, December 2026. Healthcare and banking only. Model results will be published with the recipes in
+[inferazo/recipes](https://github.com/inferazo/recipes).
+
+Not clinical, legal or regulatory validation.

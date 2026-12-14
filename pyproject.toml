@@ -1,0 +1,11 @@
+[project]
+name = "inferazo-benchmarks"
+version = "0.0.1"
+description = "Industry test suites for open models running on your own hardware"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["bench*"]
