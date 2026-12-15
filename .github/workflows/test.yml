@@ -15,7 +15,7 @@ jobs:
         run: python -m unittest discover -s tests -t . -v
       - name: perfect answers score 100 on every item
         run: |
-          for s in healthcare banking; do python -m bench.run --suite $s --oracle > /dev/null; done
+          for s in healthcare banking insurance legal; do python -m bench.run --suite $s --oracle > /dev/null; done
           python - <<'PY'
           import json, glob
           rows = [json.loads(l) for f in glob.glob("results/oracle/*.jsonl") for l in open(f)]
