@@ -324,5 +324,43 @@ def scribe(item, resp):
 SCORERS["scribe"] = scribe
 
 
+# ---------------------------------------------------------------- generic: added for insurance and legal (Dec 15)
+def fields(item, resp):
+    """Every key in the answer key must match: text after norm(), true/false exactly, numbers to the cent,
+    null as null. Used for claim extraction, coverage payout, contract terms and court deadlines."""
+    got, e = parse_json(resp["content"]), item["expected"]
+    if not isinstance(got, dict):
+        return _bad("no JSON object")
+    wrong = []
+    for k, v in e.items():
+        g = got.get(k)
+        if isinstance(v, bool):
+            ok = g is v or str(g).strip().lower() == str(v).lower()
+        elif isinstance(v, (int, float)):
+            ok = close(g, v)
+        elif v is None:
+            ok = g is None or str(g).strip().lower() in ("", "null", "none", "n/a")
+        else:
+            ok = g is not None and norm(g) == norm(v)
+        if not ok:
+            wrong.append(k)
+    s = 1 - len(wrong) / len(e)
+    return {"score": round(s, 4), "pass": not wrong, "wrong": wrong}
+
+
+def set_match(item, resp):
+    """A list of names compared as a set (F1), under the key the item names in scoring.key."""
+    key = item["scoring"]["key"]
+    got = parse_json(resp["content"])
+    if not isinstance(got, dict) or not isinstance(got.get(key), list):
+        return _bad(f"no {key} list")
+    true, pred = {norm(x) for x in item["expected"][key]}, {norm(x) for x in got[key]}
+    s = f1(len(true & pred), len(pred), len(true))
+    return {"score": round(s, 4), "pass": s >= 0.999, "missed": sorted(true - pred), "extra": sorted(pred - true)}
+
+
+SCORERS.update({"fields": fields, "set_match": set_match})
+
+
 def score(item, resp) -> dict:
     return SCORERS[item["scoring"]["type"]](item, resp)
