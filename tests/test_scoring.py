@@ -8,7 +8,7 @@ from bench.run import load, oracle
 from bench.score import parse_json, score
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
-ALL = load("healthcare", "dev", DATA) + load("banking", "dev", DATA)
+ALL = [it for s in ("healthcare", "banking", "insurance", "legal") for it in load(s, "dev", DATA)]
 
 
 def first(task, suite=None):
@@ -105,3 +105,45 @@ class Parse(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Insurance(unittest.TestCase):
+    def test_wrong_payout_fails(self):
+        it = first("coverage_calc")
+        e = dict(it["expected"], payout=it["expected"]["payout"] + 100)
+        r = score(it, {"content": json.dumps(e)})
+        self.assertFalse(r["pass"])
+        self.assertEqual(r["wrong"], ["payout"])
+
+    def test_excluded_peril_pays_nothing(self):
+        items = [i for i in ALL if i["task"] == "coverage_calc" and not i["expected"]["covered"]]
+        self.assertTrue(items)
+        self.assertTrue(all(i["expected"]["payout"] == 0 for i in items))
+
+    def test_null_and_bool_fields(self):
+        it = next(i for i in ALL if i["task"] == "claim_extract" and i["expected"]["police_report"] is None)
+        e = dict(it["expected"], police_report="none", injuries=str(it["expected"]["injuries"]).lower())
+        self.assertTrue(score(it, {"content": json.dumps(e)})["pass"])
+        e["police_report"] = "RPT-26-00000"
+        self.assertFalse(score(it, {"content": json.dumps(e)})["pass"])
+
+
+class Legal(unittest.TestCase):
+    def test_deadline_off_by_one_fails(self):
+        it = first("deadline")
+        self.assertFalse(score(it, {"content": '{"due_date": "2000-01-01"}'})["pass"])
+
+    def test_deadlines_never_land_on_closed_days(self):
+        from datetime import date
+        from bench.gen.legal import HOLIDAYS
+        for it in (i for i in ALL if i["task"] == "deadline"):
+            d = date.fromisoformat(it["expected"]["due_date"])
+            self.assertTrue(d.weekday() < 5 and d not in HOLIDAYS, it["id"])
+
+    def test_former_client_is_not_a_conflict(self):
+        it = next(i for i in ALL if i["task"] == "conflict_check" and "CLOSED" in i["messages"][1]["content"])
+        exp = it["expected"]["conflicts"]
+        user = it["messages"][1]["content"]
+        closed = [l.split("  ")[1].strip() for l in user.split("\n") if "CLOSED" in l]
+        r = score(it, {"content": json.dumps({"conflicts": exp + closed[:1]})})
+        self.assertFalse(r["pass"])
