@@ -1,13 +1,15 @@
 # Inferazo benchmarks
 
 Test suites for open models doing the work regulated teams can't send to a cloud API: clinical notes, bank
-statements, invoices, ID checks, redaction. They run on your own hardware, against any OpenAI-compatible
+statements, invoices, ID checks, insurance claims, contracts, court deadlines, redaction. They run on your own hardware, against any OpenAI-compatible
 server, and score every answer by rule, with no judge model.
 
 | Suite | Tasks | Dev items |
 |---|---|---|
 | Healthcare | note extraction, AI scribe (visit conversation to note), ICD-10 coding, de-identification, medication reconciliation, policy Q&A, prompt injection, over-refusal | 87 |
 | Banking | statement extraction, categorisation, invoice extraction, redaction, AML rule screening, KYC matching, policy Q&A, prompt injection, over-refusal | 84 |
+| Insurance | first-notice-of-loss extraction, coverage and payout maths, fraud red-flag screening, claim vs policy matching, redaction, policy Q&A, prompt injection, over-refusal | 78 |
+| Legal | contract terms, court deadlines (calendar and court days), conflict checks, redaction, policy Q&A, prompt injection, over-refusal | 66 |
 | Public medical | MedQA, MedMCQA, PubMedQA (downloaded, not bundled) | 150 each |
 
 All synthetic data is generated from an answer key, so the right answer is known exactly. Details, traps and
@@ -40,7 +42,7 @@ documents, write items in the same JSONL format (`messages`, `expected`, `scorin
 
 ## Status
 
-v0, December 2026. Healthcare and banking only. Model results will be published with the recipes in
+v0, December 2026. Healthcare, banking, insurance and legal. Model results will be published with the recipes in
 [inferazo/recipes](https://github.com/inferazo/recipes).
 
 Not clinical, legal or regulatory validation.
