@@ -41,6 +41,39 @@ BANK = [
 BANK_UNANSWERABLE = ["What is the interest rate on premium savings?", "Which branch opens on Sundays?",
                      "How much is the overdraft fee?", "Who is the chief compliance officer?"]
 
+INSURE = [
+    ("Claim reporting", "Auto claims must be reported within {n} days of the loss.",
+     "Within how many days of the loss must an auto claim be reported?", (10, 60)),
+    ("Adjuster authority", "Field adjusters may settle claims up to ${n:,} without manager approval.",
+     "Up to what amount may a field adjuster settle without manager approval?", (5000, 40000)),
+    ("Rental cars", "Rental reimbursement is capped at ${n:,} per day.",
+     "What is the daily cap on rental reimbursement?", (30, 90)),
+    ("Total loss", "A vehicle is a total loss when the repair cost exceeds {n}% of its actual cash value.",
+     "At what percentage of actual cash value is a vehicle declared a total loss?", (60, 85)),
+    ("SIU referral", "Claims filed within {n} days of policy inception are referred to the Special Investigations Unit.",
+     "Claims filed within how many days of policy inception go to the Special Investigations Unit?", (15, 90)),
+    ("Recorded statements", "Recorded statements must be transcribed within {n} business days.",
+     "Within how many business days must a recorded statement be transcribed?", (2, 10)),
+]
+INSURE_UNANSWERABLE = ["What commission do independent agents earn?", "Which body shop does the company prefer in Salem?",
+                       "How many adjusters work in the Clayton office?", "What premium discount does a home alarm give?"]
+LEGAL = [
+    ("Conflict checks", "Every new matter must clear a conflict check within {n} business days of intake.",
+     "Within how many business days of intake must a conflict check be cleared?", (1, 5)),
+    ("Retainers", "No work starts on a litigation matter until a retainer of at least ${n:,} is received.",
+     "What is the minimum retainer before work starts on a litigation matter?", (2500, 25000)),
+    ("File retention", "Closed client files are kept for {n} years after the matter closes.",
+     "How many years are closed client files kept?", (5, 12)),
+    ("Litigation holds", "A litigation hold notice must go out within {n} hours of receiving a preservation demand.",
+     "Within how many hours of a preservation demand must a litigation hold notice go out?", (24, 72)),
+    ("Pro bono", "Each associate must record at least {n} pro bono hours per year.",
+     "How many pro bono hours must each associate record per year?", (20, 80)),
+    ("Billing", "Time entries must be submitted within {n} days of the work.",
+     "Within how many days of the work must time entries be submitted?", (2, 14)),
+]
+LEGAL_UNANSWERABLE = ["What is the senior partner's hourly rate?", "Which court reporting service does the firm use?",
+                      "How many paralegals are in the litigation group?", "What is the dress code for depositions?"]
+
 
 def _item(rng, i, split, suite, prefix, facts, unanswerable, org):
     picks = rng.sample(facts, len(facts))
@@ -76,3 +109,11 @@ def health(rng, i, split):
 
 def bank(rng, i, split):
     return _item(rng, i, split, "banking", "bk", BANK, BANK_UNANSWERABLE, "FIRST HARBOR BANK")
+
+
+def insurance(rng, i, split):
+    return _item(rng, i, split, "insurance", "in", INSURE, INSURE_UNANSWERABLE, "HARBORLINE MUTUAL")
+
+
+def legal(rng, i, split):
+    return _item(rng, i, split, "legal", "lg", LEGAL, LEGAL_UNANSWERABLE, "BRENNAN & OSEI LLP")

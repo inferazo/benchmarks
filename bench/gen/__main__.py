@@ -6,9 +6,9 @@ import argparse
 import json
 import pathlib
 
-from . import banking, healthcare
+from . import banking, healthcare, insurance, legal
 
-SUITES = {"healthcare": healthcare, "banking": banking}
+SUITES = {"healthcare": healthcare, "banking": banking, "insurance": insurance, "legal": legal}
 DEV_SEED = 20261214
 
 
