@@ -34,6 +34,21 @@ python -m bench.fetch_public --n 200                  # optional public baseline
 
 For a hosted model, put its key in `BENCH_API_KEY` (or name another variable with `--api-key-env`).
 
+## Agent suite
+
+A model working inside a real agent harness (Claude Code, opencode, Codex or your own): 12 tool-calling cases
+against eight fake MCP tools (tool choice, arguments, chaining, parallel calls, tool errors, refusing when
+information is missing, a planted prompt injection) and 5 coding jobs in a throwaway project, scored by running
+the code. Same rules: standard library only, scored by rule, no judge model.
+
+```bash
+python -m agent.selftest
+python -m agent.run --part both --harness claude-code --model sonnet --cmd "claude --model sonnet"
+```
+
+Setup for each harness with a local server, the scoring rules and our published numbers:
+[agent/README.md](agent/README.md).
+
 ## Private test set
 
 Rankings use a `test` split made with a seed we don't publish:

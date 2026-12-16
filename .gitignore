@@ -4,3 +4,4 @@ data/public-medical/
 __pycache__/
 *.pyc
 .venv/
+runs/
