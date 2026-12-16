@@ -1,0 +1,10 @@
+# Added to the per-case config.toml by: python -m agent.run --harness codex --harness-config agent/examples/codex_llama.toml
+# Codex speaks only the Responses API (wire_api = "responses"), so the server must serve POST /v1/responses.
+model = "local"
+model_provider = "llama"
+
+[model_providers.llama]
+name = "llama-server"
+base_url = "http://127.0.0.1:8080/v1"
+env_key = "LLAMA_API_KEY"
+wire_api = "responses"
