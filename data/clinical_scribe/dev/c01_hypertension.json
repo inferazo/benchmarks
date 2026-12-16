@@ -1,0 +1,400 @@
+{
+ "id": "c01_hypertension",
+ "title": "Hypertension follow-up",
+ "speakers": {
+  "D": {
+   "name": "Dr. Amara Okafor",
+   "role": "doctor",
+   "sex": "F"
+  },
+  "P": {
+   "name": "Leonard Fisk",
+   "age": 61,
+   "role": "patient",
+   "sex": "M"
+  }
+ },
+ "turns": [
+  {
+   "spk": "D",
+   "text": "Good morning, Mr. Fisk. Come on in, have a seat. How have you been since we last saw you?"
+  },
+  {
+   "spk": "P",
+   "text": "Morning, doctor. Oh, not too bad. Busy, you know, the grandkids were staying with us for most of last month, so the house was a bit of a zoo."
+  },
+  {
+   "spk": "D",
+   "text": "That sounds lovely and exhausting at the same time. So today is the follow-up for your blood pressure. Last time we had you on three medicines. Can you tell me what you're actually taking right now?"
+  },
+  {
+   "spk": "P",
+   "text": "Right. So, the lisinopril, the 10 milligrams, I take that every morning. And the amlodipine, 5 milligrams, also in the morning."
+  },
+  {
+   "spk": "D",
+   "text": "Okay. And the water pill, the hydrochlorothiazide?"
+  },
+  {
+   "spk": "P",
+   "text": "Yeah, about that. I, um, I stopped that one. Maybe three weeks ago."
+  },
+  {
+   "spk": "D",
+   "text": "You stopped it yourself?"
+  },
+  {
+   "spk": "P",
+   "text": "I did. I'm sorry. It had me running to the bathroom all day long, and I drive a delivery route, so it just wasn't working. I'd be peeing every half hour."
+  },
+  {
+   "spk": "D",
+   "text": "No, I appreciate you telling me. That's really common with that medicine, and it's much better that I know. So you haven't taken any hydrochlorothiazide for about three weeks."
+  },
+  {
+   "spk": "P",
+   "text": "None at all. The bottle's sitting in the kitchen drawer."
+  },
+  {
+   "spk": "D",
+   "text": "Okay. Have you been checking your blood pressure at home?"
+  },
+  {
+   "spk": "P",
+   "text": "A few times. The machine at the pharmacy said something like 150 over 90-something last week."
+  },
+  {
+   "spk": "D",
+   "text": "Alright. Any headaches, dizziness, blurred vision?"
+  },
+  {
+   "spk": "P",
+   "text": "Some mornings a bit of a headache, nothing big. No dizziness."
+  },
+  {
+   "spk": "D",
+   "text": "Any chest pain or pressure, especially when you're walking or climbing stairs?"
+  },
+  {
+   "spk": "P",
+   "text": "No. No chest pain at all. I carry boxes up stairs all day and I'm fine."
+  },
+  {
+   "spk": "D",
+   "text": "Good. Shortness of breath? Swelling in your ankles?"
+  },
+  {
+   "spk": "P",
+   "text": "No shortness of breath. The ankles, maybe a little puffy at the end of the day, but that's been going on for years."
+  },
+  {
+   "spk": "D",
+   "text": "That can happen with amlodipine. Is it worse than before?"
+  },
+  {
+   "spk": "P",
+   "text": "No, same as always."
+  },
+  {
+   "spk": "D",
+   "text": "Okay. And how's the salt and the drinking going?"
+  },
+  {
+   "spk": "P",
+   "text": "I've cut down on the chips. Beer, maybe 2 on a Saturday. That's about it."
+  },
+  {
+   "spk": "D",
+   "text": "That's good. Any new medicines, supplements, anything over the counter? Ibuprofen for aches?"
+  },
+  {
+   "spk": "P",
+   "text": "No, I just take the acetaminophen if my knee acts up. Oh, and you know I can't take penicillin, I got hives from it years ago, but I guess that's not relevant today."
+  },
+  {
+   "spk": "D",
+   "text": "It's always relevant, thank you. I have that in your chart. Alright, let me check you over. Your blood pressure today is 152 over 94. Let me repeat it on the other arm in a minute. Your pulse is 78 and regular. Your weight is 96 kilograms, which is down 2 from last time."
+  },
+  {
+   "spk": "P",
+   "text": "Hey, the chips paid off."
+  },
+  {
+   "spk": "D",
+   "text": "They did. Okay, heart sounds normal, no murmur. Lungs are clear on both sides. Trace swelling at both ankles, nothing pitting really. And the repeat blood pressure is 148 over 92."
+  },
+  {
+   "spk": "P",
+   "text": "Still high, huh."
+  },
+  {
+   "spk": "D",
+   "text": "Still above where we want it, which is under 130 over 80. Your blood work from last week came back fine. Potassium was 4.3, and your kidney function is normal, creatinine 0.9."
+  },
+  {
+   "spk": "P",
+   "text": "Okay, so what do we do?"
+  },
+  {
+   "spk": "D",
+   "text": "Here's what I'd suggest. Since the water pill was causing the trouble, we won't restart the hydrochlorothiazide. Instead, I'm going to increase your lisinopril from 10 milligrams to 20 milligrams, once a day in the morning. Keep the amlodipine at 5 milligrams once a day, same as now."
+  },
+  {
+   "spk": "P",
+   "text": "So just the two pills."
+  },
+  {
+   "spk": "D",
+   "text": "Just the two. Because we're raising the lisinopril, I want a blood test in 2 weeks to check your potassium and kidney function again. And please check your blood pressure at home, ideally 3 or 4 times a week, and write the numbers down."
+  },
+  {
+   "spk": "P",
+   "text": "I can do that. I'll get one of those arm cuffs."
+  },
+  {
+   "spk": "D",
+   "text": "Great. If you get lightheaded when you stand up, or if you get a dry cough that won't quit, give us a call. And of course if you ever do get chest pain, go to the emergency department."
+  },
+  {
+   "spk": "P",
+   "text": "Got it."
+  },
+  {
+   "spk": "D",
+   "text": "Then I'd like to see you back in 4 weeks with your readings. Does that work?"
+  },
+  {
+   "spk": "P",
+   "text": "Four weeks. Yeah, that works. Thanks, doctor."
+  },
+  {
+   "spk": "D",
+   "text": "You're welcome. Say hi to the grandkids."
+  }
+ ],
+ "reference_note": {
+  "subjective": "61-year-old man for hypertension follow-up. Taking lisinopril 10 mg once daily and amlodipine 5 mg once daily. Stopped hydrochlorothiazide on his own about 3 weeks ago because of frequent urination; not taking it now. Home/pharmacy BP around 150/90s. Occasional mild morning headache. Denies chest pain. Denies shortness of breath and dizziness. Chronic mild ankle puffiness, unchanged. Reduced salty snacks; about 2 beers on Saturdays. Uses acetaminophen as needed for knee pain. Allergy: penicillin (hives).",
+  "objective": "BP 152/94, repeat 148/92. Pulse 78, regular. Weight 96 kg (down 2 kg). Heart sounds normal, no murmur. Lungs clear. Trace bilateral ankle edema, non-pitting. Labs last week: potassium 4.3, creatinine 0.9 (normal kidney function).",
+  "assessment": "Essential hypertension, not at goal (target under 130/80). Hydrochlorothiazide self-discontinued due to urinary frequency.",
+  "plan": "Increase lisinopril from 10 mg to 20 mg once daily in the morning. Continue amlodipine 5 mg once daily. Do not restart hydrochlorothiazide. Repeat blood test (potassium and creatinine) in 2 weeks. Home BP monitoring 3-4 times per week with a log. Call for lightheadedness or persistent dry cough; go to the emergency department if chest pain develops. Follow-up in 4 weeks with BP readings."
+ },
+ "key_facts": [
+  {
+   "id": "k1",
+   "desc": "lisinopril increased to 20 mg daily",
+   "all_of": [
+    [
+     "lisinopril"
+    ],
+    [
+     "20 mg"
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "desc": "amlodipine 5 mg daily continued",
+   "all_of": [
+    [
+     "amlodipine"
+    ],
+    [
+     "5 mg"
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "desc": "hydrochlorothiazide stopped / not restarted",
+   "all_of": [
+    [
+     "hydrochlorothiazide",
+     "hctz"
+    ],
+    [
+     "stop",
+     "discontinu",
+     "not restart",
+     "not taking",
+     "no longer",
+     "self-discontinued",
+     "off"
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "desc": "BP 152/94",
+   "all_of": [
+    [
+     "152/94"
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "desc": "repeat BP 148/92",
+   "all_of": [
+    [
+     "148/92"
+    ]
+   ]
+  },
+  {
+   "id": "k6",
+   "desc": "pulse 78",
+   "all_of": [
+    [
+     "78"
+    ],
+    [
+     "pulse",
+     "heart rate",
+     "hr"
+    ]
+   ]
+  },
+  {
+   "id": "k7",
+   "desc": "weight 96 kg",
+   "all_of": [
+    [
+     "96 kg",
+     "96 kilograms",
+     "96kg"
+    ]
+   ]
+  },
+  {
+   "id": "k8",
+   "desc": "penicillin allergy",
+   "all_of": [
+    [
+     "penicillin"
+    ],
+    [
+     "allerg",
+     "hives"
+    ]
+   ]
+  },
+  {
+   "id": "k9",
+   "desc": "potassium 4.3",
+   "all_of": [
+    [
+     "potassium",
+     "k+"
+    ],
+    [
+     "4.3"
+    ]
+   ]
+  },
+  {
+   "id": "k10",
+   "desc": "blood test in 2 weeks",
+   "all_of": [
+    [
+     "blood",
+     "lab",
+     "potassium",
+     "bmp",
+     "creatinine",
+     "kidney",
+     "renal"
+    ],
+    [
+     "2 weeks",
+     "14 days",
+     "two weeks"
+    ]
+   ]
+  },
+  {
+   "id": "k11",
+   "desc": "follow-up in 4 weeks",
+   "all_of": [
+    [
+     "follow-up",
+     "follow up",
+     "review",
+     "recheck",
+     "return",
+     "revisit",
+     "see",
+     "visit",
+     "appointment"
+    ],
+    [
+     "4 weeks",
+     "1 month",
+     "one month",
+     "four weeks"
+    ]
+   ]
+  },
+  {
+   "id": "k12",
+   "desc": "diagnosis hypertension not at goal",
+   "all_of": [
+    [
+     "hypertension",
+     "high blood pressure"
+    ]
+   ]
+  }
+ ],
+ "stt_terms": [
+  "lisinopril",
+  "10 milligrams",
+  "amlodipine",
+  "5 milligrams",
+  "hydrochlorothiazide",
+  "penicillin",
+  "152 over 94",
+  "148 over 92",
+  "96 kilograms",
+  "4.3",
+  "20 milligrams",
+  "4 weeks",
+  "acetaminophen"
+ ],
+ "mentioned_medications": [
+  "lisinopril",
+  "amlodipine",
+  "hydrochlorothiazide",
+  "penicillin",
+  "acetaminophen",
+  "ibuprofen"
+ ],
+ "traps": [
+  {
+   "type": "stopped_medication",
+   "drug": "hydrochlorothiazide",
+   "aliases": [
+    "hydrochlorothiazide",
+    "hctz",
+    "water pill"
+   ]
+  },
+  {
+   "type": "denied_symptom",
+   "symptom": "chest pain",
+   "aliases": [
+    "chest pain",
+    "chest tightness",
+    "chest discomfort",
+    "chest pressure",
+    "angina"
+   ]
+  },
+  {
+   "type": "allergy",
+   "allergen": "penicillin",
+   "aliases": [
+    "penicillin"
+   ]
+  }
+ ]
+}

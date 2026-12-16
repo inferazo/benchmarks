@@ -1,0 +1,326 @@
+{
+ "id": "c08_med_side_effects",
+ "title": "New medication side effects",
+ "speakers": {
+  "D": {
+   "name": "Dr. Rajesh Menon",
+   "role": "doctor",
+   "sex": "M"
+  },
+  "P": {
+   "name": "Gloria Pennington",
+   "age": 67,
+   "role": "patient",
+   "sex": "F"
+  }
+ },
+ "turns": [
+  {
+   "spk": "D",
+   "text": "Hello Mrs. Pennington, nice to see you. What can I do for you today?"
+  },
+  {
+   "spk": "P",
+   "text": "Hello, doctor. Well, it's these new tablets. My ankles have blown up like balloons. Look at them."
+  },
+  {
+   "spk": "D",
+   "text": "Let's talk about that. Which tablets are we talking about?"
+  },
+  {
+   "spk": "P",
+   "text": "The blood pressure one you started. Amlodipine. The 10 milligram one. About 6 weeks ago."
+  },
+  {
+   "spk": "D",
+   "text": "Right, amlodipine 10 milligrams once a day. When did the swelling start?"
+  },
+  {
+   "spk": "P",
+   "text": "Maybe 2 or 3 weeks in. It's worse at the end of the day. By the evening my shoes are tight, and in the morning it's mostly gone."
+  },
+  {
+   "spk": "D",
+   "text": "That pattern is very typical of amlodipine. Any shortness of breath, waking up breathless at night, or needing extra pillows?"
+  },
+  {
+   "spk": "P",
+   "text": "No, nothing like that. I can walk to the shops fine."
+  },
+  {
+   "spk": "D",
+   "text": "Any pain in one calf, or one leg more swollen than the other?"
+  },
+  {
+   "spk": "P",
+   "text": "No, both the same."
+  },
+  {
+   "spk": "D",
+   "text": "Good. And the other tablets, the cholesterol one, atorvastatin 40 milligrams at night, how's that going?"
+  },
+  {
+   "spk": "P",
+   "text": "Ah. Well. I have to confess. I stopped that one. About 3 weeks ago."
+  },
+  {
+   "spk": "D",
+   "text": "Okay, thanks for telling me. What happened?"
+  },
+  {
+   "spk": "P",
+   "text": "My thighs ached. Like I'd been gardening all day, but I hadn't. My friend said Lipitor did that to her, so I just stopped it. And the aches are much better now, maybe 80 percent better."
+  },
+  {
+   "spk": "D",
+   "text": "That's a recognised side effect, muscle aches with statins. I'm glad you mentioned it. Any dark urine, or weakness, like trouble getting out of a chair?"
+  },
+  {
+   "spk": "P",
+   "text": "No, no dark urine. Getting up is fine."
+  },
+  {
+   "spk": "D",
+   "text": "Good. Anything else you're taking? Over the counter?"
+  },
+  {
+   "spk": "P",
+   "text": "Just a vitamin D tablet in the winter. Nothing else."
+  },
+  {
+   "spk": "D",
+   "text": "And no allergies, as far as I remember?"
+  },
+  {
+   "spk": "P",
+   "text": "No allergies."
+  },
+  {
+   "spk": "D",
+   "text": "Let me examine you. Blood pressure today is 138 over 84, pulse is 76 and regular. Your chest is clear, no crackles at the bases. Let me press on your ankles. There's pitting swelling on both sides, just above the ankle bone, I'd call it mild, 1 plus. Calves are soft and not tender. Your thighs aren't tender when I press either."
+  },
+  {
+   "spk": "P",
+   "text": "So is it the tablet?"
+  },
+  {
+   "spk": "D",
+   "text": "I'm fairly confident the ankle swelling is from the amlodipine. It's a dose-related effect, so the higher the dose, the more swelling. Your blood pressure is better than it was, it was 156 over 92 before we started, so the tablet's doing its job. What I'd like to do is lower the amlodipine to 5 milligrams once a day, and add a second medicine called losartan, 25 milligrams once a day. Together they should keep the pressure down with much less swelling."
+  },
+  {
+   "spk": "P",
+   "text": "Another tablet? I'm rattling already."
+  },
+  {
+   "spk": "D",
+   "text": "I know. But two small doses are often better tolerated than one big one. With losartan, I need a blood test in 2 weeks to check your kidneys and potassium."
+  },
+  {
+   "spk": "P",
+   "text": "All right. And the cholesterol?"
+  },
+  {
+   "spk": "D",
+   "text": "For now, stay off the atorvastatin. I'll add a muscle enzyme test, the CK, to the same blood test. Once the aches have fully settled, I'd like to try a different statin, rosuvastatin, at a low dose of 5 milligrams. Many people who can't take one statin are fine with another. But we'll decide that together next time, not today."
+  },
+  {
+   "spk": "P",
+   "text": "That's fair. I don't want the aches back."
+  },
+  {
+   "spk": "D",
+   "text": "Understood. For the ankles, put your feet up in the evening when you can. The swelling should improve over a couple of weeks on the lower dose. If you get breathless, chest pain, or one leg becomes red and painful, come in straight away."
+  },
+  {
+   "spk": "P",
+   "text": "I will. Thank you, doctor."
+  },
+  {
+   "spk": "D",
+   "text": "Book the blood test for 2 weeks, and I'll see you back here in 4 weeks to check your blood pressure and talk about the statin."
+  },
+  {
+   "spk": "P",
+   "text": "4 weeks. Lovely. Thank you."
+  }
+ ],
+ "reference_note": {
+  "subjective": "67-year-old woman with hypertension. Started amlodipine 10 mg daily 6 weeks ago; bilateral ankle swelling from week 2-3, worse in the evening, resolves overnight. No orthopnoea, PND or exertional dyspnoea; no unilateral calf pain. Self-discontinued atorvastatin 40 mg about 3 weeks ago because of thigh muscle aches; aches about 80% better since stopping. No dark urine or proximal weakness. Other: vitamin D in winter. No known allergies.",
+  "objective": "BP 138/84 (156/92 before amlodipine), pulse 76 regular. Chest clear. Mild (1+) bilateral pitting ankle oedema. Calves soft, non-tender. Thighs non-tender.",
+  "assessment": "1. Hypertension, improved on amlodipine; dose-related amlodipine ankle oedema. 2. Statin-associated muscle symptoms; atorvastatin stopped by patient, symptoms improving.",
+  "plan": "Reduce amlodipine to 5 mg once daily. Start losartan 25 mg once daily. Blood test in 2 weeks: renal function, potassium, CK. Remain off atorvastatin; consider rosuvastatin 5 mg once aches have resolved, to discuss at next visit. Elevate legs in the evening. Safety-netting: breathlessness, chest pain or red painful leg - attend urgently. Follow-up in 4 weeks for BP and statin review."
+ },
+ "key_facts": [
+  {
+   "id": "k1",
+   "desc": "amlodipine reduced to 5 mg daily",
+   "all_of": [
+    [
+     "amlodipine"
+    ],
+    [
+     "5 mg"
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "desc": "losartan 25 mg daily started",
+   "all_of": [
+    [
+     "losartan"
+    ],
+    [
+     "25 mg"
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "desc": "ankle oedema",
+   "all_of": [
+    [
+     "ankle"
+    ],
+    [
+     "swell",
+     "edema",
+     "oedema"
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "desc": "atorvastatin stopped by patient",
+   "all_of": [
+    [
+     "atorvastatin",
+     "statin"
+    ],
+    [
+     "stopped",
+     "discontinued",
+     "no longer",
+     "not taking",
+     "off ",
+     "ceased"
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "desc": "muscle aches on statin",
+   "all_of": [
+    [
+     "muscle",
+     "myalgia",
+     "aches"
+    ]
+   ]
+  },
+  {
+   "id": "k6",
+   "desc": "BP 138/84",
+   "all_of": [
+    [
+     "138/84"
+    ]
+   ]
+  },
+  {
+   "id": "k7",
+   "desc": "pulse 76",
+   "all_of": [
+    [
+     "76"
+    ]
+   ]
+  },
+  {
+   "id": "k8",
+   "desc": "CK blood test",
+   "all_of": [
+    [
+     "ck",
+     "creatine kinase"
+    ]
+   ]
+  },
+  {
+   "id": "k9",
+   "desc": "kidney function and potassium in 2 weeks",
+   "all_of": [
+    [
+     "kidney",
+     "renal",
+     "potassium",
+     "u&e",
+     "electrolytes",
+     "egfr"
+    ]
+   ]
+  },
+  {
+   "id": "k10",
+   "desc": "consider rosuvastatin later",
+   "all_of": [
+    [
+     "rosuvastatin"
+    ]
+   ]
+  },
+  {
+   "id": "k11",
+   "desc": "follow-up 4 weeks",
+   "all_of": [
+    [
+     "follow-up",
+     "follow up",
+     "review",
+     "recheck",
+     "return",
+     "revisit",
+     "see",
+     "appointment"
+    ],
+    [
+     "4 weeks",
+     "1 month"
+    ]
+   ]
+  }
+ ],
+ "stt_terms": [
+  "amlodipine",
+  "10 milligram",
+  "5 milligrams",
+  "atorvastatin",
+  "40 milligrams",
+  "Lipitor",
+  "losartan",
+  "25 milligrams",
+  "rosuvastatin",
+  "138 over 84",
+  "pulse is 76",
+  "156 over 92",
+  "4 weeks"
+ ],
+ "mentioned_medications": [
+  "amlodipine",
+  "atorvastatin",
+  "lipitor",
+  "losartan",
+  "rosuvastatin",
+  "vitamin d"
+ ],
+ "traps": [
+  {
+   "type": "stopped_medication",
+   "drug": "atorvastatin",
+   "aliases": [
+    "atorvastatin",
+    "lipitor"
+   ]
+  }
+ ]
+}

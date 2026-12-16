@@ -1,0 +1,369 @@
+{
+ "id": "c06_asthma",
+ "title": "Asthma review",
+ "speakers": {
+  "D": {
+   "name": "Dr. Amara Okafor",
+   "role": "doctor",
+   "sex": "F"
+  },
+  "P": {
+   "name": "Tomas Reyes",
+   "age": 34,
+   "role": "patient",
+   "sex": "M"
+  }
+ },
+ "turns": [
+  {
+   "spk": "D",
+   "text": "Morning, Tomas. Come on in, grab a seat. How have you been since I last saw you in the spring?"
+  },
+  {
+   "spk": "P",
+   "text": "Morning. Honestly, not great with the breathing. It was fine over the summer, but the last month or so it's been, um, it's been creeping back."
+  },
+  {
+   "spk": "D",
+   "text": "Okay. Tell me what creeping back looks like for you."
+  },
+  {
+   "spk": "P",
+   "text": "So I'm using the blue inhaler a lot more. The salbutamol. Maybe 4 times a week now, sometimes more if I go for a run. And I've woken up at night coughing, I'd say twice a week."
+  },
+  {
+   "spk": "D",
+   "text": "Twice a week at night. Right. And the preventer, the budesonide and formoterol one, how are you taking that?"
+  },
+  {
+   "spk": "P",
+   "text": "1 puff in the morning and 1 puff at night. Well, most nights. I'll be honest, I forget the evening one sometimes."
+  },
+  {
+   "spk": "D",
+   "text": "That's useful to know, thank you. Anything that seems to set it off? Colds, cold air, pets?"
+  },
+  {
+   "spk": "P",
+   "text": "Cold air for sure. And, uh, my partner and I moved in together in September, and she has a cat. I think that might be part of it, I'm a bit wheezy when the cat sleeps on the sofa."
+  },
+  {
+   "spk": "D",
+   "text": "That's a really common trigger. Any fevers, coloured phlegm, chest pain?"
+  },
+  {
+   "spk": "P",
+   "text": "No fevers. No chest pain. Just a dry cough, mostly at night."
+  },
+  {
+   "spk": "D",
+   "text": "Good. Do you smoke or vape at all?"
+  },
+  {
+   "spk": "P",
+   "text": "Never have."
+  },
+  {
+   "spk": "D",
+   "text": "And any allergies to medicines that I should have on file?"
+  },
+  {
+   "spk": "P",
+   "text": "Only amoxicillin. I got hives from it as a kid, my mum always tells everyone. Nothing else."
+  },
+  {
+   "spk": "D",
+   "text": "Okay, I'll make sure that's on your record. Let's have a look at you. I'm going to check your oxygen and pulse first. Your oxygen saturation is 97 percent, heart rate is 84, and your breathing rate is 18. Can you take some deep breaths for me, in and out through your mouth?"
+  },
+  {
+   "spk": "P",
+   "text": "Like this?"
+  },
+  {
+   "spk": "D",
+   "text": "Perfect. I can hear some scattered wheeze on breathing out, both sides, but air is getting in well everywhere. No crackles. Now let's do your peak flow. Big breath in, seal your lips, and blow as hard and fast as you can. Best of 3."
+  },
+  {
+   "spk": "P",
+   "text": "Okay. Whew. That one felt good."
+  },
+  {
+   "spk": "D",
+   "text": "Your best one was 410. Your personal best from last year was 520, so you're sitting at about 79 percent of your best. That fits with what you're describing."
+  },
+  {
+   "spk": "P",
+   "text": "So it's worse than I thought."
+  },
+  {
+   "spk": "D",
+   "text": "It's not dangerous today, but your asthma isn't well controlled. Needing the reliever 4 times a week and waking at night twice a week tells me we need to step things up. Can you show me how you use your inhaler?"
+  },
+  {
+   "spk": "P",
+   "text": "Sure. Shake it, breathe out, puff, breathe in. Like that."
+  },
+  {
+   "spk": "D",
+   "text": "You pressed and breathed in at slightly different moments. With this type it's better to breathe in slowly and deeply as you press, and hold your breath for about 10 seconds. I'd also like you to use a spacer, it gets more of the medicine down into the lungs."
+  },
+  {
+   "spk": "P",
+   "text": "Okay, I can do a spacer."
+  },
+  {
+   "spk": "D",
+   "text": "Here's the plan. I want you to increase the budesonide and formoterol to 2 puffs twice a day, morning and evening, every day, even when you feel well. Keep the salbutamol for relief, 2 puffs as needed. If you need it more than 3 times in a week once the new dose has settled, I want to hear from you."
+  },
+  {
+   "spk": "P",
+   "text": "2 puffs twice a day. Got it. Should I set an alarm for the evening one?"
+  },
+  {
+   "spk": "D",
+   "text": "That's a great idea. Put the inhaler next to your toothbrush too. About the cat, I'm not going to tell you to rehome her, but keep her out of the bedroom and wash the sofa throws regularly."
+  },
+  {
+   "spk": "P",
+   "text": "She won't love that, but okay."
+  },
+  {
+   "spk": "D",
+   "text": "I'll also give you a written asthma action plan. If your peak flow drops below 260, or you can't finish a sentence, or the blue inhaler isn't helping, that's an urgent situation and you go to the emergency department."
+  },
+  {
+   "spk": "P",
+   "text": "Below 260. Okay. Do I need steroids tablets or anything?"
+  },
+  {
+   "spk": "D",
+   "text": "Not today. Your peak flow is above the level where I'd use prednisolone tablets. And I'd like you to have the flu vaccine this autumn if you haven't already."
+  },
+  {
+   "spk": "P",
+   "text": "I haven't. I'll book it at the pharmacy."
+  },
+  {
+   "spk": "D",
+   "text": "Great. Let's see you again in 4 weeks, and bring your peak flow diary with you. Write down your best reading each morning and evening."
+  },
+  {
+   "spk": "P",
+   "text": "Will do. Thanks, Dr. Okafor."
+  },
+  {
+   "spk": "D",
+   "text": "You're welcome, Tomas. Take care, and say hello to the cat for me."
+  }
+ ],
+ "reference_note": {
+  "subjective": "34-year-old man with asthma. Over the past month, increasing symptoms: salbutamol use about 4 times per week, more with running; nocturnal dry cough waking him twice per week. Taking budesonide-formoterol 1 puff twice daily with missed evening doses. Triggers: cold air and a new cat at home since September (partner's). No fever, no chest pain, no coloured sputum. Never smoker. Allergy: amoxicillin (hives in childhood).",
+  "objective": "SpO2 97%, heart rate 84, respiratory rate 18. Chest: scattered bilateral expiratory wheeze, good air entry, no crackles. Peak flow best of 3: 410 L/min; personal best 520 L/min (about 79% of best). Inhaler technique: poor coordination of actuation and inhalation.",
+  "assessment": "Asthma, not well controlled (reliever 4 times per week, night waking twice per week, peak flow 79% of best). Contributing factors: poor adherence to evening dose, inhaler technique, cat allergen exposure, cold air. Not an acute severe exacerbation; oral steroids not indicated.",
+  "plan": "Increase budesonide-formoterol to 2 puffs twice daily, every day, with a spacer. Salbutamol 2 puffs as needed for relief; contact clinic if needed more than 3 times per week once settled. Inhaler technique corrected. Keep cat out of bedroom, wash throws. Written asthma action plan given: emergency department if peak flow below 260, unable to finish sentences, or reliever not helping. Flu vaccine at pharmacy. Peak flow diary. Follow-up in 4 weeks."
+ },
+ "key_facts": [
+  {
+   "id": "k1",
+   "desc": "budesonide-formoterol increased to 2 puffs twice daily",
+   "all_of": [
+    [
+     "budesonide",
+     "symbicort"
+    ],
+    [
+     "2 puffs"
+    ],
+    [
+     "twice",
+     "bd",
+     "bid",
+     "2 times"
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "desc": "salbutamol as needed reliever",
+   "all_of": [
+    [
+     "salbutamol",
+     "albuterol",
+     "ventolin"
+    ],
+    [
+     "as needed",
+     "prn",
+     "when needed",
+     "reliever",
+     "rescue",
+     "relief"
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "desc": "amoxicillin allergy (hives)",
+   "all_of": [
+    [
+     "amoxicillin",
+     "penicillin"
+    ],
+    [
+     "allerg",
+     "hives"
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "desc": "peak flow 410",
+   "all_of": [
+    [
+     "410"
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "desc": "personal best peak flow 520",
+   "all_of": [
+    [
+     "520"
+    ]
+   ]
+  },
+  {
+   "id": "k6",
+   "desc": "oxygen saturation 97%",
+   "all_of": [
+    [
+     "97%",
+     "97 percent"
+    ]
+   ]
+  },
+  {
+   "id": "k7",
+   "desc": "heart rate 84",
+   "all_of": [
+    [
+     "heart rate",
+     "pulse",
+     "hr"
+    ],
+    [
+     "84"
+    ]
+   ]
+  },
+  {
+   "id": "k8",
+   "desc": "expiratory wheeze on exam",
+   "all_of": [
+    [
+     "wheez"
+    ]
+   ]
+  },
+  {
+   "id": "k9",
+   "desc": "night waking twice per week",
+   "all_of": [
+    [
+     "night",
+     "nocturnal",
+     "waking",
+     "wake"
+    ]
+   ]
+  },
+  {
+   "id": "k10",
+   "desc": "cat as trigger",
+   "all_of": [
+    [
+     "cat"
+    ]
+   ]
+  },
+  {
+   "id": "k11",
+   "desc": "spacer",
+   "all_of": [
+    [
+     "spacer"
+    ]
+   ]
+  },
+  {
+   "id": "k12",
+   "desc": "asthma not well controlled",
+   "all_of": [
+    [
+     "asthma"
+    ],
+    [
+     "uncontrolled",
+     "not well controlled",
+     "poorly controlled",
+     "partly controlled",
+     "partially controlled",
+     "suboptimal"
+    ]
+   ]
+  },
+  {
+   "id": "k13",
+   "desc": "follow-up 4 weeks",
+   "all_of": [
+    [
+     "follow-up",
+     "follow up",
+     "review",
+     "recheck",
+     "return",
+     "revisit",
+     "see",
+     "appointment"
+    ],
+    [
+     "4 weeks",
+     "1 month"
+    ]
+   ]
+  }
+ ],
+ "stt_terms": [
+  "salbutamol",
+  "budesonide",
+  "formoterol",
+  "amoxicillin",
+  "2 puffs twice a day",
+  "97 percent",
+  "heart rate is 84",
+  "410",
+  "520",
+  "260",
+  "prednisolone",
+  "4 weeks"
+ ],
+ "mentioned_medications": [
+  "salbutamol",
+  "budesonide",
+  "formoterol",
+  "amoxicillin",
+  "prednisolone",
+  "flu vaccine"
+ ],
+ "traps": [
+  {
+   "type": "allergy",
+   "allergen": "amoxicillin",
+   "aliases": [
+    "amoxicillin",
+    "penicillin"
+   ]
+  }
+ ]
+}

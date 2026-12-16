@@ -1,0 +1,9 @@
+{
+ "id": "c06_asthma",
+ "doctor_voice": "bf_emma",
+ "patient_voice": "am_fenrir",
+ "tts": "Kokoro-82M q8_0 via audio.cpp (CPU)",
+ "noise": "pink noise amp 0.012 + 50 Hz hum, speech loudnorm -20 LUFS",
+ "duration_s": 260.8,
+ "synth_wall_s": 323.0
+}

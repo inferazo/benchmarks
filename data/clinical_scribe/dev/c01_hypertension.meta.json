@@ -1,0 +1,9 @@
+{
+ "id": "c01_hypertension",
+ "doctor_voice": "af_bella",
+ "patient_voice": "bm_george",
+ "tts": "Kokoro-82M q8_0 via audio.cpp (CPU)",
+ "noise": "pink noise amp 0.012 + 50 Hz hum, speech loudnorm -20 LUFS",
+ "duration_s": 288.9,
+ "synth_wall_s": 368.7
+}

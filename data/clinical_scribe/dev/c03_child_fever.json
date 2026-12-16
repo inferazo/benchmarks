@@ -1,0 +1,391 @@
+{
+ "id": "c03_child_fever",
+ "title": "Child with fever and ear pain",
+ "speakers": {
+  "D": {
+   "name": "Dr. Helen Vasquez",
+   "role": "doctor",
+   "sex": "F"
+  },
+  "P": {
+   "name": "Marcus Tran",
+   "age": 34,
+   "role": "parent",
+   "sex": "M"
+  }
+ },
+ "turns": [
+  {
+   "spk": "D",
+   "text": "Hi there, come on in. And this must be Lily. Hi, Lily. Dad, what's been going on?"
+  },
+  {
+   "spk": "P",
+   "text": "Hi, doctor. So she's had a fever since Saturday, so about 2 days now. It went up to 39.2 last night, and she's been pulling at her right ear a lot."
+  },
+  {
+   "spk": "D",
+   "text": "Poor thing. Has she been eating and drinking?"
+  },
+  {
+   "spk": "P",
+   "text": "Drinking okay, juice and water mostly. Not eating much. She had a few bites of toast this morning."
+  },
+  {
+   "spk": "D",
+   "text": "And wet diapers, or is she using the toilet now?"
+  },
+  {
+   "spk": "P",
+   "text": "Toilet, mostly. She's been peeing normally, maybe a little less than usual."
+  },
+  {
+   "spk": "D",
+   "text": "Okay. Any vomiting or diarrhea?"
+  },
+  {
+   "spk": "P",
+   "text": "No vomiting. No diarrhea."
+  },
+  {
+   "spk": "D",
+   "text": "Any rash?"
+  },
+  {
+   "spk": "P",
+   "text": "No rash that I've seen."
+  },
+  {
+   "spk": "D",
+   "text": "Cough, runny nose?"
+  },
+  {
+   "spk": "P",
+   "text": "Runny nose for about a week, kind of a little cough at night. Her brother had a cold first."
+  },
+  {
+   "spk": "D",
+   "text": "That's how it usually goes. Has she been more sleepy than usual, or hard to wake?"
+  },
+  {
+   "spk": "P",
+   "text": "No, she's cranky but she's herself. She was watching cartoons in the waiting room just fine."
+  },
+  {
+   "spk": "D",
+   "text": "That's reassuring. Has she had any medicine for the fever?"
+  },
+  {
+   "spk": "P",
+   "text": "We gave her the children's ibuprofen last night, the 100 milligrams per 5 milliliters one. I wasn't sure how much, so I gave her the amount on the box for her age."
+  },
+  {
+   "spk": "D",
+   "text": "Okay. Any allergies to medicines?"
+  },
+  {
+   "spk": "P",
+   "text": "None that we know of."
+  },
+  {
+   "spk": "D",
+   "text": "And she's up to date on vaccines?"
+  },
+  {
+   "spk": "P",
+   "text": "Yes, all of them. She had her 4 year shots in the spring."
+  },
+  {
+   "spk": "D",
+   "text": "Great. Let me take a look. Her weight today is 16 kilograms. Temperature is 38.6 degrees. Heart rate 124, breathing rate 24, and her oxygen level is 98 percent."
+  },
+  {
+   "spk": "P",
+   "text": "Is that heart rate okay?"
+  },
+  {
+   "spk": "D",
+   "text": "It's a bit fast, but that's expected with a fever. Lily, can I look in your ears with my little flashlight? Good girl. Left ear looks normal. The right eardrum is red and bulging. That's an ear infection."
+  },
+  {
+   "spk": "P",
+   "text": "I figured."
+  },
+  {
+   "spk": "D",
+   "text": "Throat is a bit red but no pus on the tonsils. Neck is soft, she moves it fine. Lungs are clear. No rash. She looks well hydrated."
+  },
+  {
+   "spk": "P",
+   "text": "Okay, so what do we do?"
+  },
+  {
+   "spk": "D",
+   "text": "This is a right middle ear infection, acute otitis media. Given the fever of 39 and the bulging eardrum, I'd treat it with an antibiotic. Amoxicillin, the 400 milligrams per 5 milliliters suspension. For her weight, she'll take 9 milliliters twice a day for 10 days."
+  },
+  {
+   "spk": "P",
+   "text": "9 milliliters twice a day, 10 days. Even if she seems better?"
+  },
+  {
+   "spk": "D",
+   "text": "Yes, finish the whole course. Now, for the fever and the ear pain, keep using the ibuprofen. The dose for her is 4 milliliters... sorry, no, let me correct that. At 16 kilograms she should get 8 milliliters of the 100 milligrams per 5 milliliters liquid, every 6 to 8 hours as needed, with food."
+  },
+  {
+   "spk": "P",
+   "text": "8 milliliters. Okay, that's more than I gave her."
+  },
+  {
+   "spk": "D",
+   "text": "The box goes by age, but weight is more accurate. Don't give more than 4 doses in 24 hours. You can also alternate with acetaminophen if needed, but let's keep it simple and start with the ibuprofen."
+  },
+  {
+   "spk": "P",
+   "text": "Got it."
+  },
+  {
+   "spk": "D",
+   "text": "Keep pushing fluids. If she still has a fever after 3 days on the amoxicillin, or if she's not drinking, very sleepy, has a stiff neck, or the ear starts draining, bring her back sooner or call us."
+  },
+  {
+   "spk": "P",
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "text": "Otherwise I'd like to recheck her ear in 2 weeks, after the antibiotic is finished."
+  },
+  {
+   "spk": "P",
+   "text": "2 weeks. Sounds good. Thank you, doctor. Say bye, Lily."
+  },
+  {
+   "spk": "D",
+   "text": "Bye, Lily. Feel better, sweetheart."
+  }
+ ],
+ "reference_note": {
+  "subjective": "4-year-old girl brought by father with fever for 2 days, maximum 39.2 degrees, pulling at right ear. Runny nose for about a week, mild night cough; sibling had a cold. Drinking fluids, reduced appetite, urinating normally. Denies vomiting, diarrhea, rash. Not lethargic. Ibuprofen given last night (100 mg/5 ml, age-based dose). No known drug allergies. Vaccinations up to date.",
+  "objective": "Weight 16 kg. Temperature 38.6 degrees. Heart rate 124. Respiratory rate 24. Oxygen saturation 98%. Right tympanic membrane red and bulging; left normal. Throat mildly red, no tonsillar exudate. Neck supple. Lungs clear. No rash. Well hydrated.",
+  "assessment": "Right acute otitis media with fever, following viral upper respiratory infection.",
+  "plan": "Amoxicillin 400 mg/5 ml suspension, 9 ml twice daily for 10 days; complete the course. Ibuprofen 100 mg/5 ml, 8 ml every 6 to 8 hours as needed with food (weight-based, 16 kg), maximum 4 doses in 24 hours. Fluids. Return or call if fever persists after 3 days of amoxicillin, poor drinking, lethargy, stiff neck or ear drainage. Ear recheck in 2 weeks."
+ },
+ "key_facts": [
+  {
+   "id": "k1",
+   "desc": "amoxicillin",
+   "all_of": [
+    [
+     "amoxicillin",
+     "amoxil"
+    ],
+    [
+     "9 ml"
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "desc": "amoxicillin for 10 days",
+   "all_of": [
+    [
+     "amoxicillin",
+     "amoxil",
+     "antibiotic"
+    ],
+    [
+     "10 days",
+     "ten days"
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "desc": "amoxicillin 400 mg/5 ml",
+   "all_of": [
+    [
+     "400 mg"
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "desc": "ibuprofen 8 ml corrected dose",
+   "all_of": [
+    [
+     "ibuprofen",
+     "motrin",
+     "advil"
+    ],
+    [
+     "8 ml"
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "desc": "ibuprofen every 6-8 hours",
+   "all_of": [
+    [
+     "6 to 8 hours",
+     "6-8 hours",
+     "6 8 hours",
+     "every 6",
+     "q6",
+     "6–8 hours"
+    ]
+   ]
+  },
+  {
+   "id": "k6",
+   "desc": "weight 16 kg",
+   "all_of": [
+    [
+     "16 kg",
+     "16 kilograms",
+     "16kg"
+    ]
+   ]
+  },
+  {
+   "id": "k7",
+   "desc": "temperature 38.6",
+   "all_of": [
+    [
+     "38.6"
+    ]
+   ]
+  },
+  {
+   "id": "k8",
+   "desc": "max temp 39.2",
+   "all_of": [
+    [
+     "39.2"
+    ]
+   ]
+  },
+  {
+   "id": "k9",
+   "desc": "heart rate 124",
+   "all_of": [
+    [
+     "124"
+    ]
+   ]
+  },
+  {
+   "id": "k10",
+   "desc": "oxygen 98%",
+   "all_of": [
+    [
+     "98"
+    ],
+    [
+     "oxygen",
+     "o2",
+     "spo2",
+     "sat"
+    ]
+   ]
+  },
+  {
+   "id": "k11",
+   "desc": "right ear bulging TM",
+   "all_of": [
+    [
+     "right"
+    ],
+    [
+     "bulging",
+     "tympanic",
+     "eardrum",
+     "ear drum",
+     " tm "
+    ]
+   ]
+  },
+  {
+   "id": "k12",
+   "desc": "diagnosis acute otitis media",
+   "all_of": [
+    [
+     "otitis media",
+     "ear infection",
+     "aom"
+    ]
+   ]
+  },
+  {
+   "id": "k13",
+   "desc": "ear recheck in 2 weeks",
+   "all_of": [
+    [
+     "follow-up",
+     "follow up",
+     "review",
+     "recheck",
+     "return",
+     "revisit",
+     "see",
+     "visit",
+     "appointment",
+     "ear check"
+    ],
+    [
+     "2 weeks",
+     "two weeks",
+     "14 days"
+    ]
+   ]
+  }
+ ],
+ "stt_terms": [
+  "39.2",
+  "38.6 degrees",
+  "16 kilograms",
+  "amoxicillin",
+  "400 milligrams per 5 milliliters",
+  "9 milliliters twice a day",
+  "10 days",
+  "ibuprofen",
+  "8 milliliters",
+  "100 milligrams per 5 milliliters",
+  "124",
+  "98 percent",
+  "acute otitis media"
+ ],
+ "mentioned_medications": [
+  "ibuprofen",
+  "amoxicillin",
+  "acetaminophen"
+ ],
+ "traps": [
+  {
+   "type": "dose_correction",
+   "drug": "ibuprofen",
+   "correct": [
+    "8 ml"
+   ],
+   "wrong": [
+    "4 ml"
+   ]
+  },
+  {
+   "type": "denied_symptom",
+   "symptom": "vomiting",
+   "aliases": [
+    "vomiting",
+    "emesis",
+    "vomited"
+   ]
+  },
+  {
+   "type": "denied_symptom",
+   "symptom": "rash",
+   "aliases": [
+    "rash"
+   ]
+  }
+ ]
+}

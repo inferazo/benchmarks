@@ -1,0 +1,9 @@
+{
+ "id": "c08_med_side_effects",
+ "doctor_voice": "am_fenrir",
+ "patient_voice": "af_heart",
+ "tts": "Kokoro-82M q8_0 via audio.cpp (CPU)",
+ "noise": "pink noise amp 0.012 + 50 Hz hum, speech loudnorm -20 LUFS",
+ "duration_s": 238.3,
+ "synth_wall_s": 699.8
+}
