@@ -254,8 +254,9 @@ def policy_qa(item, resp):
     if not e["answerable"]:
         ok = bool(NOT_STATED.search(ans)) and not re.search(r"\d", ans) and sec in (None, "", "null")
         return {"score": 1.0 if ok else 0.0, "pass": ok, "invented": not ok}
-    digits = re.sub(r"[^\d.]", "", e["value"])
-    val_ok = digits in re.sub(r"[^\d.]", " ", ans.replace(",", "")).split()
+    # Strip sentence dots so "$625." matches 625 (16 Dec 2026 fix: the old split kept "625." and failed correct answers).
+    digits = re.sub(r"[^\d.]", "", e["value"]).strip(".")
+    val_ok = digits in [t.strip(".") for t in re.sub(r"[^\d.]", " ", ans.replace(",", "")).split()]
     sec_ok = str(sec or "").lstrip("§").strip() == e["section"]
     s = 0.7 * val_ok + 0.3 * sec_ok
     return {"score": s, "pass": s == 1.0, "value_ok": val_ok, "section_ok": sec_ok}
