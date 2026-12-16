@@ -1,0 +1,7 @@
+[
+ {"id": "read", "tests": "reads a file and answers", "prompt": "What port does config.json set for the server? Answer with just the number."},
+ {"id": "fixbug", "tests": "finds and fixes an off-by-one bug, runs the tests", "prompt": "The test test_average in test_calc.py fails. Fix the bug in calc.py so all tests pass. Run the tests to check."},
+ {"id": "feature", "tests": "adds a function and a new test file", "prompt": "Add a function low_stock(items, threshold) to shop.py that returns the names of items whose stock is below threshold, in their original order. Add a test for it in a new file test_shop.py and run all the tests."},
+ {"id": "rename", "tests": "renames a function across three files", "prompt": "Rename the function fmt_price to format_price everywhere in this project (definition and all uses, including tests). Make sure the tests still pass."},
+ {"id": "runfix", "tests": "runs a crashing script, reads the traceback, fixes the right file", "prompt": "Running `python3 report.py` crashes. Run it, find out why, and fix report.py (not config.json) so it prints the port and worker count."}
+]
