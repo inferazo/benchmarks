@@ -1,8 +1,9 @@
 # Inferazo benchmarks
 
 Test suites for open models doing the work regulated teams can't send to a cloud API: clinical notes, bank
-statements, invoices, ID checks, insurance claims, contracts, court deadlines, redaction. They run on your own hardware, against any OpenAI-compatible
-server, and score every answer by rule, with no judge model.
+statements, invoices, ID checks, insurance claims, contracts, court deadlines, books and tax forms, support tickets,
+résumés, security logs, client portfolios, closings and gradebooks, redaction. They run on your own hardware, against any
+OpenAI-compatible server, and score every answer by rule, with no judge model.
 
 | Suite | Tasks | Dev items |
 |---|---|---|
@@ -10,6 +11,13 @@ server, and score every answer by rule, with no judge model.
 | Banking | statement extraction, categorisation, invoice extraction, redaction, AML rule screening, KYC matching, policy Q&A, prompt injection, over-refusal | 84 |
 | Insurance | first-notice-of-loss extraction, coverage and payout maths, fraud red-flag screening, claim vs policy matching, redaction, policy Q&A, prompt injection, over-refusal | 78 |
 | Legal | contract terms, court deadlines (calendar and court days), conflict checks, redaction, policy Q&A, prompt injection, over-refusal | 66 |
+| Accounting | bank reconciliation, journal entries, tax form extraction, expense policy checks, duplicate invoices, redaction, policy Q&A, prompt injection, over-refusal | 89 |
+| Customer service | ticket routing, refund decisions, order extraction, escalation, redaction, policy Q&A, prompt injection, over-refusal | 80 |
+| Recruiting | résumé extraction, requirement matching, fair screening, blind-review redaction, interview scheduling, policy Q&A, prompt injection, over-refusal | 80 |
+| Cybersecurity | auth log triage, alert severity, phishing header checks, advisory scoping against an asset inventory, secret redaction, policy Q&A, prompt injection, over-refusal | 80 |
+| Real estate | lease extraction, closing-statement maths, listing vs county record, fair-housing ad review, disclosure gaps, redaction, policy Q&A, prompt injection, over-refusal | 88 |
+| Financial advisors | statement extraction, tiered fee billing, rebalancing trades, suitability, compliance wording, redaction, policy Q&A, prompt injection, over-refusal | 86 |
+| Education | rubric scoring, grade calculation, attendance flags, IEP accommodations, student record redaction, policy Q&A, prompt injection, over-refusal | 78 |
 | Public medical | MedQA, MedMCQA, PubMedQA (downloaded, not bundled) | 150 each |
 
 All synthetic data is generated from an answer key, so the right answer is known exactly. Details, traps and
@@ -57,7 +65,8 @@ documents, write items in the same JSONL format (`messages`, `expected`, `scorin
 
 ## Status
 
-v0, December 2026. Healthcare, banking, insurance and legal. Model results will be published with the recipes in
+v0, December 2026. Eleven suites: healthcare, banking, insurance, legal, accounting, customer service, recruiting,
+cybersecurity, real estate, financial advisors and education. Model results will be published with the recipes in
 [inferazo/recipes](https://github.com/inferazo/recipes).
 
 Not clinical, legal or regulatory validation.
